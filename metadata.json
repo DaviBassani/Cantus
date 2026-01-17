@@ -1,0 +1,5 @@
+{
+  "name": "Cantus",
+  "description": "A specialized web editor for Gregorian Chant scores using traditional square notation on a tetragram.",
+  "requestFramePermissions": []
+}
